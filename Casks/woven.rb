@@ -1,6 +1,6 @@
 cask "woven" do
-  version "0.2.67"
-  sha256 "0231e1ef1b65d8910d28c7c4141e32d6b7ed26eaea430e88aa748bd98a709e96"
+  version "0.2.68"
+  sha256 "b8db19b6175ca0e1e32dec1b7bc08d91173940e189de958f1f7cfaa130d7ee9e"
 
   url "https://release.woven.video/Woven-#{version}.dmg"
   name "Woven"
